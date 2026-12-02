@@ -609,4 +609,4 @@ Create the Pull Request; it merges once all Actions pass.
 [MIT](LICENSE) © 2026 windowix
 
 
-*Generated at: 2026-12-01 12:59 UTC*
+*Generated at: 2026-12-02 19:07 UTC*
