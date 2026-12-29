@@ -246,6 +246,18 @@
 - 支持语言：en-US / zh-CN
 - 介绍视频：https://www.bilibili.com/video/BV1QLbD6KEiU
 
+### [WinHarbor](https://github.com/AtsukiMC/WinHarbor) [实用]
+
+介绍：一款 Linux 桌面应用，可通过 Wine 运行 Windows 程序，并直接用 Windows 应用编辑本地文件。
+
+还原的部分：Windows 的「打开方式」操作，可为本地文件选择要使用的应用。
+
+- 许可证：MIT
+- 作者：[AtsukiMC](https://github.com/AtsukiMC)
+- 主要语言：ja-JP
+- 支持语言：ja-JP / en-US
+- 介绍视频：（待补充）
+
 ### [WinSAT for *nix](https://github.com/WhatDamon/WinSAT)
 
 介绍：为 *nix 提供 Windows 风味的系统评测体验和体验指数
@@ -609,4 +621,4 @@ git push
 [MIT](LICENSE) © 2026 windowix
 
 
-*生成于: 2026-12-29 05:15 UTC*
+*生成于: 2026-12-29 10:01 UTC*

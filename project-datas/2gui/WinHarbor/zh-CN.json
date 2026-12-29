@@ -1,0 +1,16 @@
+{
+  "name": "WinHarbor",
+  "intro": "一款 Linux 桌面应用，可通过 Wine 运行 Windows 程序，并直接用 Windows 应用编辑本地文件。",
+  "restores": "Windows 的「打开方式」操作，可为本地文件选择要使用的应用。",
+  "license": "MIT",
+  "url": "https://github.com/AtsukiMC/WinHarbor",
+  "authors": [
+    {
+      "name": "AtsukiMC",
+      "url": "https://github.com/AtsukiMC"
+    }
+  ],
+  "lang_primary": "ja-JP",
+  "lang_supported": ["ja-JP", "en-US"],
+  "intent": "practical"
+}

@@ -246,6 +246,18 @@ Restores: UWP pop-up on Windows 10
 - Supported languages: en-US / zh-CN
 - Intro video: https://www.bilibili.com/video/BV1QLbD6KEiU
 
+### [WinHarbor](https://github.com/AtsukiMC/WinHarbor) [Practical]
+
+Intro: A Linux desktop app for launching Windows software through Wine and editing local files in Windows apps.
+
+Restores: The Windows “Open with” workflow for choosing an app to open a local file.
+
+- License: MIT
+- Authors: [AtsukiMC](https://github.com/AtsukiMC)
+- Primary language: ja-JP
+- Supported languages: ja-JP / en-US
+- Intro video: (pending)
+
 ### [WinSAT for *nix](https://github.com/WhatDamon/WinSAT)
 
 Intro: A standalone software designed to provide a Windows-style system performance assessment and experience index.
@@ -609,4 +621,4 @@ Create the Pull Request; it merges once all Actions pass.
 [MIT](LICENSE) © 2026 windowix
 
 
-*Generated at: 2026-12-29 05:15 UTC*
+*Generated at: 2026-12-29 10:01 UTC*
