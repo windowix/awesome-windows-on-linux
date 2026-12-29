@@ -1,0 +1,16 @@
+{
+  "name": "WinHarbor",
+  "intro": "A Linux desktop app for launching Windows software through Wine and editing local files in Windows apps.",
+  "restores": "The Windows “Open with” workflow for choosing an app to open a local file.",
+  "license": "MIT",
+  "url": "https://github.com/AtsukiMC/WinHarbor",
+  "authors": [
+    {
+      "name": "AtsukiMC",
+      "url": "https://github.com/AtsukiMC"
+    }
+  ],
+  "lang_primary": "ja-JP",
+  "lang_supported": ["ja-JP", "en-US"],
+  "intent": "practical"
+}
